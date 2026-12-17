@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Hasviel Spec Skill">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2F26"><animate attributeName="stop-color" values="#0B2F26;#123F32;#0B2F26" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="55%" stop-color="#0E3A2E"/>
+      <stop offset="100%" stop-color="#071F19"><animate attributeName="stop-color" values="#071F19;#0B2F26;#071F19" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A15B"/>
+      <stop offset="50%" stop-color="#E8CF9A"><animate attributeName="offset" values="0.2;0.8;0.2" dur="5s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#C6A15B"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C6A15B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 58px; font-weight: 700; fill: #F7F1E3; letter-spacing: .5px; }
+      .tag { font-family: Arial, Helvetica, sans-serif; font-size: 25px; fill: #E9E2D0; }
+      .kick { font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 4px; fill: #C6A15B; }
+      .small { font-family: Arial, Helvetica, sans-serif; font-size: 16px; fill: #C9C2AE; }
+      .fade { animation: fadeIn 1.4s ease-out both; }
+      .fade2 { animation: fadeIn 1.4s ease-out .35s both; }
+      .fade3 { animation: fadeIn 1.4s ease-out .7s both; }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      .float1 { animation: floaty 6s ease-in-out infinite; }
+      .float2 { animation: floaty 7.5s ease-in-out infinite reverse; }
+      .float3 { animation: floaty 9s ease-in-out infinite; }
+      @keyframes floaty { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-16px) rotate(8deg); } }
+    </style>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect x="-260" y="0" width="260" height="400" fill="url(#sweep)"><animate attributeName="x" values="-260;1200" dur="6s" repeatCount="indefinite"/></rect>
+  <circle cx="1050" cy="70" r="130" fill="none" stroke="#C6A15B" stroke-opacity="0.25" stroke-width="1.5"/>
+  <circle cx="1050" cy="70" r="88" fill="none" stroke="#C6A15B" stroke-opacity="0.18" stroke-width="1.5"><animate attributeName="r" values="82;94;82" dur="6s" repeatCount="indefinite"/></circle>
+  <g fill="#C6A15B">
+    <ellipse class="float1" cx="985" cy="300" rx="14" ry="7" opacity="0.85"/>
+    <ellipse class="float2" cx="1065" cy="250" rx="11" ry="6" opacity="0.65"/>
+    <ellipse class="float3" cx="920" cy="90" rx="10" ry="5" opacity="0.55"/>
+    <circle class="float2" cx="1120" cy="330" r="5" opacity="0.8"/>
+    <circle class="float1" cx="875" cy="335" r="4" opacity="0.6"/>
+    <circle class="float3" cx="1015" cy="150" r="4" opacity="0.7"/>
+  </g>
+  <rect x="72" y="64" width="54" height="4" rx="2" fill="url(#gold)"/>
+  <text class="kick fade" x="72" y="104">SPEC-FIRST WORKFLOW</text>
+  <text class="title fade2" x="70" y="178">Hasviel Spec Skill</text>
+  <text class="tag fade3" x="72" y="228">Write the spec first. Then build what you meant.</text>
+  <rect x="72" y="256" width="180" height="3" rx="1.5" fill="url(#gold)"/>
+  <text class="small fade3" x="72" y="296">by Hasviel Studio  ·  hasvielstudio.site</text>
+</svg>
